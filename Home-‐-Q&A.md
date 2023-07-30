@@ -4,4 +4,10 @@ DNS records, full and differential (day-to-day comparisons, to find newly regist
 Enumeration is performed through NSEC walking and zone transfer (AXFR) on eligible domains.  
 
 * **Why do you need a remote server to perform these enumerations ? Why can't you just use a Github Actions workflow ?**  
-Because of [this](https://github.com/flotwig/TLDR-2/issues/1)
+Because of [this](https://github.com/flotwig/TLDR-2/issues/1)  
+
+* **Which other sources do you plan to integrate ?**  
+At least everything [here](https://github.com/monoidic/TLDR2/issues/1)
+
+* **Where can I find some other Newly Registered Domains ?**  
+https://www.whoisds.com/newly-registered-domains (https://github.com/PeterDaveHello/nrd-list-downloader)
