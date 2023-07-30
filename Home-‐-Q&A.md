@@ -6,6 +6,9 @@ Enumeration is performed through NSEC walking and zone transfer (AXFR) on eligib
 * **Why do you need a remote server to perform these enumerations ? Why can't you just use a Github Actions workflow ?**  
 Because of [this](https://github.com/flotwig/TLDR-2/issues/1)  
 
+* **When do you perform the enumeration ?**  
+See [this](https://github.com/atenreiro/opensquat/issues/87#issuecomment-1614262643)
+
 * **Which other sources do you plan to integrate ?**  
 At least everything [here](https://github.com/monoidic/TLDR2/issues/1)
 
