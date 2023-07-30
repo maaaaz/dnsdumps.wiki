@@ -9,5 +9,5 @@ Because of [this](https://github.com/flotwig/TLDR-2/issues/1)
 * **Which other sources do you plan to integrate ?**  
 At least everything [here](https://github.com/monoidic/TLDR2/issues/1)
 
-* **Where can I find some other Newly Registered Domains ?**  
+* **Where can I find some other Newly Registered Domains for free ?**  
 https://www.whoisds.com/newly-registered-domains (https://github.com/PeterDaveHello/nrd-list-downloader)
