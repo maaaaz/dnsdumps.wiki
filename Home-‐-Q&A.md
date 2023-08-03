@@ -10,7 +10,9 @@ Because of [this](https://github.com/flotwig/TLDR-2/issues/1)
 See [this](https://github.com/atenreiro/opensquat/issues/87#issuecomment-1614262643)
 
 * **Which other sources do you plan to integrate ?**  
-At least everything [here](https://github.com/monoidic/TLDR2/issues/1)
+At least:
+  * Everything [here](https://github.com/monoidic/TLDR2/issues/1)
+  * https://github.com/trickest/zip
 
 * **Where can I find some other Newly Registered Domains for free ?**  
 https://www.whoisds.com/newly-registered-domains (https://github.com/PeterDaveHello/nrd-list-downloader)
