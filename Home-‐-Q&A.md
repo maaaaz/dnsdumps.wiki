@@ -13,6 +13,7 @@ See [this](https://github.com/atenreiro/opensquat/issues/87#issuecomment-1614262
 At least:
   * Everything [here](https://github.com/monoidic/TLDR2/issues/1)
   * https://github.com/trickest/zip
+  * https://github.com/maaaaz/dnsdumps/issues/1 
 
 * **Where can I find some other Newly Registered Domains for free ?**  
 https://www.whoisds.com/newly-registered-domains (https://github.com/PeterDaveHello/nrd-list-downloader)
